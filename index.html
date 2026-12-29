@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 ✨</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars-bg" id="starsBg"></div>
+<div class="bg-celebration" id="bgCelebration"></div>
+<div class="progress" id="progress"></div>
+
+<button class="back-float" id="backBtn" aria-label="Go back">← Back</button>
+
+<!-- 1. SPLASH -->
+<section class="screen active" id="splashScreen">
+  <div class="splash-wrap">
+    <div class="splash-count" id="splashCount">3</div>
+    <p class="sub">Get ready for something special...</p>
+  </div>
+</section>
+
+<!-- 2. INTRO -->
+<section class="screen" id="introScreen">
+  <div class="card">
+    <p class="eyebrow">A FRESH START·2027</p>
+    <h1 class="glow-title"> HELLO, 2027!</h1>
+    <p class="sub">Before we begin — who's opening this wish?</p>
+    <div class="input-row">
+      <input id="nameInput" type="text" placeholder="Your name..." maxlength="20" autocomplete="off">
+    </div>
+    <button class="btn" id="nameBtn">Continue →</button>
+  </div>
+</section>
+
+<!-- 3. PASSWORD -->
+<section class="screen" id="lockScreen">
+  <div class="card" id="lockCard">
+    <p class="greet">Thank You for being here <span id="greetName">friend</span> 👋</p>
+    <div style="font-size:2.4rem">🔒</div>
+    <h2>Enter the secret code</h2>
+    <p class="sub small">A little key for a big wish</p>
+    <div class="input-row">
+      <input id="pwInput" type="password" placeholder="Type password..." autocomplete="off">
+      <button class="btn" id="unlockBtn">Unlock ✨</button>
+    </div>
+    <p class="error" id="errorMsg"></p>
+    <p class="hint"><strong>Hint: the year we're celebrating 😉</strong></p>
+  </div>
+</section>
+
+<!-- 4. CELEBRATION -->
+<section class="screen" id="partyScreen">
+  <div class="card">
+    <p class="eyebrow">Hey <span id="partyName">friend</span> 👋</p>
+    <h1 class="party-title">Happy 2027!</h1>
+    <div class="wish-card">
+      <p>New year, same unbreakable bond. 🤍</p>
+      <p>Wishing you  good health ,big wins in your career and a peaceful, happy life ahead.</p>
+      <p>Grateful for you today and always. Happy 2027! ✨</p>
+    </div>
+    <button class="btn" id="toWishBtn">Make a Wish 🌠</button>
+  </div>
+</section>
+
+<!-- 5. WISH -->
+<section class="screen" id="wishScreen">
+  <div class="card">
+    <p class="eyebrow">The sky is listening</p>
+    <h2>Make a wish for 2027 ✨</h2>
+    <textarea id="wishInput" placeholder="Write your wish here... (something big, something small, something true)"></textarea>
+    <button class="btn" id="sendWishBtn">Send to the Stars 🌠</button>
+  </div>
+</section>
+
+<!-- 6. MEMORY -->
+<section class="screen" id="memoryScreen">
+  <div class="card">
+    <p class="eyebrow">2026 → 2027</p>
+    <h2>Tap the cards to flip ✨</h2>
+    <div class="memory-grid">
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">💪🌱</div>
+          <div class="flip-back">😊<small>Stay strong, keep growing and move forward.</small></div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">😊🏆</div>
+          <div class="flip-back">🏆<small>Start happily, achieve bigger things and embrace new opportunities.</small></div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">🎯🎉</div>
+          <div class="flip-back">🎉<small>Set your goals, achieve your dreams and celebrate every victory.</small></div>
+        </div>
+      </div>
+    </div>
+    <button class="btn" id="toCalendarBtn">See your 2027 ahead 📅</button>
+  </div>
+</section>
+
+<!-- 7. CALENDAR -->
+<section class="screen" id="calendarScreen">
+  <div class="card wide calendar-card">
+    <p class="eyebrow">The Year Ahead</p>
+    <h2>Your 2027 Telugu Calendar 📅</h2>
+    <p class="sub small">Tap a glowing date to reveal its story ✨</p>
+
+    <div class="legend">
+      <span class="legend-chip"><span class="legend-dot"></span> Festival / Public Holiday</span>
+      <span class="legend-chip"><span class="legend-dot rest"></span> Rest Day (Sun / 2nd Sat)</span>
+    </div>
+
+    <div class="calendar-grid" id="calendarGrid"></div>
+
+    <button class="btn" id="toFinaleBtn">One last thing →</button>
+  </div>
+</section>
+
+
+<!-- 8. FINALE -->
+<section class="screen" id="finaleScreen">
+  <div class="card">
+    <p class="eyebrow">✨ Every ending is a beautiful beginning 🌅</p>
+
+    <h1 class="glow-title">Here's to Us & 2027 🥂</h1>
+
+    <p class="sub">
+      May this year bring you new opportunities 🚀,
+      endless happiness 😊, and countless reasons to smile.
+      Keep growing 🌱, keep believing ✨,
+      and make every moment fabulous! 🎆
+    </p>
+
+    <p class="signature">
+     A little wish for a wonderful year ahead
+      <span id="finaleName">Sonu </span>
+    </p>
+
+    <button class="btn ghost" id="replayBtn">
+      Relive the Moments 🔁
+    </button>
+  </div>
+</section>
+
+
+
+<!-- HOLIDAY POPUP (10 seconds auto-close) -->
+<div class="holiday-backdrop" id="holidayBackdrop"></div>
+<div class="holiday-popup" id="holidayPopup" role="dialog" aria-modal="true">
+  <button class="hp-close" id="hpClose" aria-label="Close">✕</button>
+  <div class="hp-emoji" id="hpEmoji">🎉</div>
+  <div class="hp-name" id="hpName">Holiday</div>
+  <div class="hp-date" id="hpDate">Date</div>
+  <div class="hp-purpose" id="hpPurpose">Purpose</div>
+  <div class="hp-hint" id="hpHint">Auto-closes in 10 seconds · tap here to keep it open</div>
+</div>
+
+<div id="rocketLayer"></div>
+<div id="confettiLayer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
